@@ -14,20 +14,20 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id	      | integer	  |not null, primary key  |
-| spotId      | integer   |not null, foreign key  |
+| arenaId     | integer   |not null, foreign key  |
 | userId      | integer	  |not null, foreign key  |
 | review      | string	  |not null               |
 | created_at  | datetime  |not null               |
 | updated_at  | datetime  |not null               |
 * `userId` references `Users` table
-* `spotId` references `Arenas` table
+* `arenaId` references `Arenas` table
 
 
 ## `Bookings`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key           |
-| spotId      |integer	  | not null, foreign key |
+| arenaId     |integer	  | not null, foreign key |
 | userId      | integer   | not null, foreign key |
 | startDate   | datetime  | not null              |
 | endDate     |	datetime  | not null              |
@@ -56,7 +56,7 @@
 |-------------|-----------|-----------------------|
 | Column Name |	Data Type | Details               |
 | id	      | integer   | not null, primary key |
-| spotId      |	integer   | not null, foreign key |
+| arenaId     |	integer   | not null, foreign key |
 | url         |	string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
