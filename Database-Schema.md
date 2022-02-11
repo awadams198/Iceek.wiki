@@ -1,44 +1,56 @@
-## users
+# `Database Schema`
+
+## `Users`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
 | username    | string    | not null, unique      |
-| email	      | string	  | not null, indexed, unique|
+| email	      | string	  | not null, unique      |
 |hashedPassword| string	  | not null              |
-| password    | string    | not null              |
+| created_at  |datetime   | not null              |
+| updated_at  |datetime   | not null              |
 
-## potions
+## `Reviews`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | primary key, not null |
-| name        | string    | not null, unique      |
-| description | text      | not null              |
-| type_id     | integer   | foreign key, not null |
+| id	      | integer	  |not null, primary key  |
+| spotId      | integer   |not null, foreign key  |
+| userId      | integer	  |not null, foreign key  |
+| review      | string	  |not null               |
+| created_at  | datetime  |not null               |
+| updated_at  | datetime  |not null               |
 
-## potion types
+## `Bookings`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | primary key, not null |
-| name        | string    | not null, unique      |
+| id          | integer   | primary key           |
+| spotId      |integer	  | not null, foreign key |
+| userId      | integer   | not null, foreign key |
+| startDate   | datetime  | not null              |
+| endDate     |	datetime  | not null              |
+| created_at  |	datetime  | not null              |
+| updated_at  |	datetime  | not null              |
 
-## comments
+## `Spots`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | primary key, not null |
-| comment     | text      | not null              |
-| user_id     | integer   | foreign key, not null |
-| potion_id   | integer   | foreign key, not null |
+| id	      | integer	  | not null, primary key |
+| name	      | string    | not null              |
+| userId      | integer   | not null, foreign key |
+| price       | decimal   | not null              |
+| address     |	string	  | not null              |
+| city        |	string	  | not null              |
+| state       |	string	  | not null              |
+| country     |	string	  | not null              |
+| created_at  |	datetime  | not null              |
+| updated_at  |	datetime  | not null              |
 
-## inventory
+## Images
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | primary key, not null |
-| user_id     | integer   | foreign key, not null |
-| potion_id   | integer   | foreign key, not null |
-
-## votes
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | primary key, not null |
-| user_id     | integer   | foreign key, not null |
-| potion_id   | integer   | foreign key, not null |
+| Column Name |	Data Type | Details               |
+| id	      | integer   | not null, primary key |
+| spotId      |	integer   | not null, foreign key |
+| url         |	string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
