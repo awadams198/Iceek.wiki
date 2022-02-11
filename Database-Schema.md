@@ -19,6 +19,9 @@
 | review      | string	  |not null               |
 | created_at  | datetime  |not null               |
 | updated_at  | datetime  |not null               |
+* `userId` references `Users` table
+* `spotId` references `Arenas` table
+
 
 ## `Bookings`
 | column name | data type | details               |
@@ -30,8 +33,10 @@
 | endDate     |	datetime  | not null              |
 | created_at  |	datetime  | not null              |
 | updated_at  |	datetime  | not null              |
+* `userId` references `Users` table
+* `arenaId` references `Arenas` table
 
-## `Spots`
+## `Arenas`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id	      | integer	  | not null, primary key |
@@ -44,6 +49,7 @@
 | country     |	string	  | not null              |
 | created_at  |	datetime  | not null              |
 | updated_at  |	datetime  | not null              |
+* `userId` references `Users` table
 
 ## Images
 | column name | data type | details               |
@@ -54,3 +60,4 @@
 | url         |	string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+* `arenaId` references `Arenas` table
