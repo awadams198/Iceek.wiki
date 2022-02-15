@@ -58,7 +58,7 @@
 
 ## Updating Arenas
 
-*As a logged in user, I want to be able to edit my Arena by clicking an Edit button associated with the Arena anywhere that Arena appears.
+* As a logged in user, I want to be able to edit my Arena by clicking an Edit button associated with the Arena anywhere that Arena appears.
   * When I'm on the /arenas, /arenas/:id, or /users/:id/arenas pages:
     * I can click "Edit" to make permanent changes to Arenas I have posted.
     * So that I can fix any errors.
