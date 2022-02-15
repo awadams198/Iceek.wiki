@@ -67,7 +67,7 @@
 
 * As a logged in user, I want to be able to delete my Arena by clicking a Delete button associated with the Arena anywhere that Arena appears.
   * When I'm on the /arenas, /arenas/:id, or /users/:id/arenas pages:
-    * I can click "Delete" to permanently delete a Spot I have posted.
+    * I can click "Delete" to permanently delete a Arena I have posted.
 
 # Booking
 
@@ -77,17 +77,17 @@
     * I can Book a Arena if it is available.
 
 ## Viewing a Booking
-* As a logged out user, I want to be able to view a specific Spot and the associated Bookings.
+* As a logged out user, I want to be able to view a specific Arena and the associated Bookings.
   * When I'm on the /arenas/:id page:
     * I can view the content of the Arena, as well as the associated Bookings.
-* As a logged in user, I want to be able to view a specific Spot and the associated Bookings.
+* As a logged in user, I want to be able to view a specific Arena and the associated Bookings.
   * When I'm on the /arenas/:id page:
     * I can view the content of the Arena, as well as the associated Bookings.
     * So that I can read and interact with the Reviews and Bookings posted by other Users.
 
 
 ## Updating a Booking
-* As a logged out user, I want to be able to view a specific Spot and the associated Bookings.
+* As a logged out user, I want to be able to view a specific Arena and the associated Bookings.
   * When I'm on the /arenas/:id page:
     * I can view the content of the Arena, as well as the associated Bookings.
 
@@ -107,10 +107,10 @@
 
 ## Viewing a Review
 
-* As a logged out user, I want to be able to view a specific Spot and the associated Reviews.
+* As a logged out user, I want to be able to view a specific Arena and the associated Reviews.
   * When I'm on the /arenas/:id page:
     * I can view the content of the Arena, as well as the associated Reviews.
-* As a logged in user, I want to be able to view a specific Spot and its associated Reviews.
+* As a logged in user, I want to be able to view a specific Arena and its associated Reviews.
   * When I'm on the /arenas/:id page:
     * I can view the content of the Arena, as well as the associated Reviews.
 
