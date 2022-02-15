@@ -56,49 +56,45 @@
     * I can view the content of the Arena, as well as the associated Reviews and Bookings.
      *So that I can read and interact with the Arena by adding my own Review or Booking the arena I am viewing.
 
-## Updating Projects
+## Updating Arenas
 
-* As a logged in or logged out user, I want to be able to view the arenas that have been posted.
-  * When I'm on the /projectId page:
-    * I can click "Edit" to make permanent changes to project I have posted.
+*As a logged in user, I want to be able to edit my Arena by clicking an Edit button associated with the Arena anywhere that Arena appears.
+  * When I'm on the /arenas, /arenas/:id, or /users/:id/arenas pages:
+    * I can click "Edit" to make permanent changes to Arenas I have posted.
     * So that I can fix any errors.
 
-## Deleting Projects
+## Deleting Arenas
 
-* As a logged in user, I want to be able to delete my project by clicking a "Delete" button associated with 
-  the projects anywhere that projects appears.
-  * When I'm on the /projectId page:
-    * I can click "Delete" to permanently delete a projects I have posted.]
+* As a logged in user, I want to be able to delete my Arena by clicking a Delete button associated with the Arena anywhere that Arena appears.
+  * When I'm on the /arenas, /arenas/:id, or /users/:id/arenas pages:
+    * I can click "Delete" to permanently delete a Spot I have posted.
 
+# Reviews
 
-## Creating a Comment
-* As a logged in user, I want to be able to comment on a project that I have navigated to.
-  * When I am on the /projectId page:
-    * I can easily locate the button to comment on a project throughout the posted project
-    * After clicking the comment button I am prompted by a form to fill out my comment. 
-    * I can then submit my comment after I am finished composing it. 
-    * After submitting my comment I am then able to see my comment published to the project page
+## Creating a Review
+* As a logged in user, I want to be able to leave a Review on a Arena.
+  * When I'm on the /arenas/:id page:
+    * I can Review a Arena.
+     * So that I can let other users known about my experience.
 
-## Viewing a Comment
+## Viewing a Review
 
-* As a logged in user, I want to be able to view a selection of the most recent comments to a project.
-  * When I'm on the /projectId page:
-    * I can see the comments associated with the project.
-    * So that I can read and respond to the comments from the community.
-    * As a logged in or logged out user, I want to be able to view a specific comment.
-    * I can view the content of the project, as well as the associated comments.
+* As a logged out user, I want to be able to view a specific Spot and the associated Reviews.
+  * When I'm on the /arenas/:id page:
+    * I can view the content of the Arena, as well as the associated Reviews.
+* As a logged in user, I want to be able to view a specific Spot and its associated Reviews.
+  * When I'm on the /arenas/:id page:
+    * I can view the content of the Arena, as well as the associated Reviews.
 
-## Updating a Comment
+## Updating a Review
 
-* As a logged in user and owner of a comment, I want to be able to edit my comment by clicking an Edit button associated with the 
-  comment.
-  * When I'm on the /projectId page:
-    * I can click "Edit" to make permanent changes to a comment I have posted.
-    * So that I can fix any errors I make in my comment.
+* As a logged in user, I want to be able to edit my Reviews by clicking an Edit button associated with the Review.
+  * When I'm on the /arenas/:id or /users/:id/arenas pages:
+    * I can click "Edit" to make permanent changes to the Review I have posted.
+    * So that I can fix any errors I make in my Reviews
 
-## Deleting a Comment
+## Deleting a Review
 
-* As a logged in user and owner of a comment, I want to be able to delete my comment by clicking a Delete button associated with 
-  the comment anywhere that comment appears.
-  * When I'm on the /projectId pages:
-    * I can click "Delete" to permanently delete a comment I have posted.gn-up form.
+* As a logged in user, I want to be able to delete my Reviews by clicking a Delete button associated with the Review.
+  * When I'm on the /arenas/:id or /users/:id/arenas pages:
+    * I can click "Delete" to permanently delete a Review I have posted.
