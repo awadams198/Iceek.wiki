@@ -54,7 +54,7 @@
 * As a logged in user, I want to be able to view a specific Arena and its associated Reviews and Bookings.
   * When I'm on the /arenas/:id page:
     * I can view the content of the Arena, as well as the associated Reviews and Bookings.
-     *So that I can read and interact with the Arena by adding my own Review or Booking the spot I am viewing.
+     *So that I can read and interact with the Arena by adding my own Review or Booking the arena I am viewing.
 
 ## Updating Projects
 
