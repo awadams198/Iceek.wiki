@@ -39,7 +39,7 @@
 | updated_at  |	datetime  | not null              |
 * `userId` references `Users` table
 
-## Images
+## `Images`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | Column Name |	Data Type | Details               |
