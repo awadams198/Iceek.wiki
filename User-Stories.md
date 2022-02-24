@@ -43,30 +43,26 @@
 
 ## Viewing Arenas
 
-* As a logged in or logged out user, I want to be able to view the arenas that have been posted.
+* As a logged in user, I want to be able to view the arenas that have been posted.
   * When I'm on the /arenas page:
     * I can view arenas that have been posted.
     * So that I can read and interact with the arenas that were posted by other users.
-  * As a logged out user, I want to be able to view a specific arena and its associated reviews.
-    * When I'm on the /arenas/:id page:
-    * I can view the content of the Arena, as well as the associated reviews and information.
-    * So that I can read the Arena information and Reviews.
-* As a logged in user, I want to be able to view a specific Arena and its associated Reviews and Bookings.
+* As a logged in user, I want to be able to view a specific Arena and its associated Reviews.
   * When I'm on the /arenas/:id page:
-    * I can view the content of the Arena, as well as the associated Reviews and Bookings.
-     *So that I can read and interact with the Arena by adding my own Review or Booking the arena I am viewing.
+    * I can view the content of the Arena, as well as the associated Reviews.
+     *So that I can read and interact with the Arena by adding my own Review.
 
 ## Updating Arenas
 
-* As a logged in user, I want to be able to edit my Arena by clicking an Edit button associated with the Arena anywhere that Arena appears.
-  * When I'm on the /arenas, /arenas/:id, or /users/:id/arenas pages:
+* As a logged in user, I want to be able to edit my Arena by clicking an Edit button associated with the Arena.
+  * When I'm on the /arenas/:id page:
     * I can click "Edit" to make permanent changes to Arenas I have posted.
     * So that I can fix any errors.
 
 ## Deleting Arenas
 
-* As a logged in user, I want to be able to delete my Arena by clicking a Delete button associated with the Arena anywhere that Arena appears.
-  * When I'm on the /arenas, /arenas/:id, or /users/:id/arenas pages:
+* As a logged in user, I want to be able to delete my Arena by clicking a Delete button associated with the Arena.
+  * When I'm on the /arenas/:id page:
     * I can click "Delete" to permanently delete a Arena I have posted.
 
 
@@ -81,9 +77,6 @@
 
 ## Viewing a Review
 
-* As a logged out user, I want to be able to view a specific Arena and the associated Reviews.
-  * When I'm on the /arenas/:id page:
-    * I can view the content of the Arena, as well as the associated Reviews.
 * As a logged in user, I want to be able to view a specific Arena and its associated Reviews.
   * When I'm on the /arenas/:id page:
     * I can view the content of the Arena, as well as the associated Reviews.
@@ -91,12 +84,12 @@
 ## Updating a Review
 
 * As a logged in user, I want to be able to edit my Reviews by clicking an Edit button associated with the Review.
-  * When I'm on the /arenas/:id or /users/:id/arenas pages:
+  * When I'm on the /arenas/:id page:
     * I can click "Edit" to make permanent changes to the Review I have posted.
     * So that I can fix any errors I make in my Reviews
 
 ## Deleting a Review
 
 * As a logged in user, I want to be able to delete my Reviews by clicking a Delete button associated with the Review.
-  * When I'm on the /arenas/:id or /users/:id/arenas pages:
+  * When I'm on the /arenas/:id page:
     * I can click "Delete" to permanently delete a Review I have posted.
