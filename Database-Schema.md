@@ -23,18 +23,6 @@
 * `arenaId` references `Arenas` table
 
 
-## `Bookings`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | primary key           |
-| arenaId     |integer	  | not null, foreign key |
-| userId      | integer   | not null, foreign key |
-| startDate   | datetime  | not null              |
-| endDate     |	datetime  | not null              |
-| created_at  |	datetime  | not null              |
-| updated_at  |	datetime  | not null              |
-* `userId` references `Users` table
-* `arenaId` references `Arenas` table
 
 ## `Arenas`
 | column name | data type | details               |
