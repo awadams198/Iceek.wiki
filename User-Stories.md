@@ -69,32 +69,6 @@
   * When I'm on the /arenas, /arenas/:id, or /users/:id/arenas pages:
     * I can click "Delete" to permanently delete a Arena I have posted.
 
-# Booking
-
-## Creating a Booking
-* As a logged in user, I want to be able to Book an Arena.
-  * When I'm on the /arenas/:id page:
-    * I can Book a Arena if it is available.
-
-## Viewing a Booking
-* As a logged out user, I want to be able to view a specific Arena and the associated Bookings.
-  * When I'm on the /arenas/:id page:
-    * I can view the content of the Arena, as well as the associated Bookings.
-* As a logged in user, I want to be able to view a specific Arena and the associated Bookings.
-  * When I'm on the /arenas/:id page:
-    * I can view the content of the Arena, as well as the associated Bookings.
-    * So that I can read and interact with the Reviews and Bookings posted by other Users.
-
-
-## Updating a Booking
-* As a logged out user, I want to be able to view a specific Arena and the associated Bookings.
-  * When I'm on the /arenas/:id page:
-    * I can view the content of the Arena, as well as the associated Bookings.
-
-## Deleting a Booking
-* As a logged in user, I want to be able to delete my Bookings by clicking a Delete button associated with the Bookings.
-  * When I'm on the /arenas/:id or /users/:id/arenas pages
-    * I can click "Delete" to permanently delete a Booking I have posted.
 
 
 # Reviews
