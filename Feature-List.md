@@ -1,5 +1,5 @@
 # Iceek
-Iceek is a clone of AirBnB, where users can host an ice arena, book an ice arena, leave reviews for ice arenas and search for ice arenas
+Iceek is an Airbnb clone for ice skating allowing users to host, find, and leave reviews on ice rinks.
 
 ## Creating a new account, login, signup, and demo login
 * Users can sign up, log in, and log out.
